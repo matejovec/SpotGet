@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Downloaded music / archives (never commit copyrighted media)
+downloads/
+*.part
+*.ytdl
+*.mp3
+*.m4a
+*.opus
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Secrets / local env
+.env
+.env.*
